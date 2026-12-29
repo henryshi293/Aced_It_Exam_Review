@@ -1,0 +1,12 @@
+{
+  "name": "exam-review-skill",
+  "description": "A Claude skill for reviewing for exams.",
+  "owner": { "name": "henryshi293" },
+  "plugins": [
+    {
+      "name": "exam-review",
+      "source": "./",
+      "description": "Plan and run an exam review from your own course materials and graded work."
+    }
+  ]
+}

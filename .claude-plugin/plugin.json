@@ -1,0 +1,7 @@
+{
+  "name": "exam-review",
+  "description": "Plan and run an exam review from your own course materials and graded work.",
+  "version": "1.0.0",
+  "author": { "name": "henryshi293" },
+  "license": "MIT"
+}
