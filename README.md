@@ -1,6 +1,6 @@
 # Exam review skill
 
-A skill for Claude that plans and runs your exam review from your own course materials. It works out where you lost marks on graded work, then builds the review around that.
+An agent skill that plans and runs your exam review from your own course materials. It runs in Claude, Codex, Cursor, Gemini CLI, GitHub Copilot and other tools that read `SKILL.md` files. It finds where you lost marks on graded work, then builds the review around that.
 
 I extracted it from a real finals review covering two very different courses, one mathematical and one in the humanities. The rules in it come from what went wrong and got fixed along the way.
 
@@ -31,9 +31,29 @@ Code execution must be on in **Settings > Capabilities**. The menus are describe
 /plugin install exam-review@exam-review-skill
 ```
 
+### Codex, Cursor, Gemini CLI, GitHub Copilot and others
+
+With [Node.js](https://nodejs.org) installed, run this and pick your tools from the list:
+
+```
+npx skills add henryshi293/exam-review-skill -g
+```
+
+To install for Codex only, add `-a codex`. This uses the open-source [skills](https://github.com/vercel-labs/skills) installer.
+
+Or copy the folder yourself. Codex reads skills from `~/.agents/skills`:
+
+```
+git clone https://github.com/henryshi293/exam-review-skill
+mkdir -p ~/.agents/skills
+cp -r exam-review-skill/skills/exam-review ~/.agents/skills/
+```
+
+For a single project, copy it to `.agents/skills` inside that project instead. In Codex, type `$exam-review` to start it, or describe what you need.
+
 ## Use it
 
-Attach your files, or connect the folder they are in, and say what you need:
+Attach your files, or open your tool in the folder they are in, and say what you need:
 
 > My calculus and history finals are on April 18 and 20. Here are my syllabuses, graded midterms and problem sets. Make me a review plan and exercises for what I'm weak on.
 
@@ -51,7 +71,7 @@ Graded exams help the most. Without them, the skill can still plan and write exe
 
 ## Good to know
 
-- **Check the answers.** Claude can be wrong. The skill tells it to recompute numerical answers and to say which ones it checked, but your instructor's notes come first.
+- **Check the answers.** AI tools can be wrong. The skill tells them to recompute numerical answers and to say which ones it checked, but your instructor's notes come first.
 - **Follow your course's rules.** This is for review, not for open quizzes, exams or graded assignments.
 - **Keep course materials private.** Your instructor's questions and your graded papers aren't yours to publish.
 

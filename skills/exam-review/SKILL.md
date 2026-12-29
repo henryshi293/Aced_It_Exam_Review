@@ -28,7 +28,7 @@ Keep these as separate documents, so the student can work without seeing solutio
 | Mock exam, one per course | Exam, with solutions in their own tab or file |
 | Mistakes to retry | Questions they lost marks on, with answers in their own tab or file |
 
-Use an editable document tool if you have one. Otherwise write Markdown files. Create each document when it is first needed.
+Use an editable document tool if you have one. Otherwise write Markdown files: put them in a `review/` folder beside the course materials, keep each answer key in its own file (`practice-problems.md` and `practice-problems-answers.md`), and leave the student's original files unchanged. Create each document when it is first needed.
 
 The student will edit these: highlighting finished days, underlining, rewording. Read a document again before changing it, change only the part they asked about, and keep their marks.
 
@@ -36,7 +36,7 @@ The student will edit these: highlighting finished days, underlining, rewording.
 
 Collect what the student has: syllabus, graded exams, problem sets, review sheets, lecture notes, the course website, textbook chapters.
 
-**List every file and open every one before planning.** Pay special attention to anything named "review", "final" or "practice". An instructor's review sheet often holds the exam time, the room and the official topic list, and finding it halfway through means redoing the plan. If you can't open a file or a page is missing, tell the student which one.
+**List every file and open every one before planning.** Pay special attention to anything named "review", "final" or "practice". An instructor's review sheet often holds the exam time, the room and the official topic list, and finding it halfway through means redoing the plan. Graded exams are often scans or photos: read the pages as images if text extraction comes back empty or garbled. If you can't open a file or a page is missing, tell the student which one, and ask for a photo or for the text pasted in.
 
 Establish these facts for each exam, and note where each came from:
 
